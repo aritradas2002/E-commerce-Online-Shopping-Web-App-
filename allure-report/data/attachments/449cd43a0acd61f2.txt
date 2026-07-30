@@ -1,0 +1,9 @@
+
+Products Added
+Sauce Labs Bolt T-Shirt - $15.99
+Test.allTheThings() T-Shirt (Red) - $15.99
+Sauce Labs Fleece Jacket - $49.99
+Sauce Labs Bike Light - $9.99
+
+Cart Count Before Reset : 4
+PASS : Reset App State Successful

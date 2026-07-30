@@ -1,0 +1,29 @@
+
+Selected Products
+Name : Sauce Labs Backpack
+Price: $29.99
+--------------------------
+Name : Sauce Labs Onesie
+Price: $7.99
+--------------------------
+Name : Test.allTheThings() T-Shirt (Red)
+Price: $15.99
+--------------------------
+Name : Sauce Labs Fleece Jacket
+Price: $49.99
+--------------------------
+Cart Count : 4
+
+Products Inside Cart
+Name : Sauce Labs Backpack
+Price: $29.99
+--------------------------
+Name : Sauce Labs Onesie
+Price: $7.99
+--------------------------
+Name : Test.allTheThings() T-Shirt (Red)
+Price: $15.99
+--------------------------
+Name : Sauce Labs Fleece Jacket
+Price: $49.99
+--------------------------

@@ -1,0 +1,19 @@
+
+Selected Products
+{'name': 'Sauce Labs Bike Light', 'price': '$9.99'}
+{'name': 'Sauce Labs Onesie', 'price': '$7.99'}
+{'name': 'Sauce Labs Fleece Jacket', 'price': '$49.99'}
+{'name': 'Sauce Labs Backpack', 'price': '$29.99'}
+
+Cart Validation Successful
+
+Order Summary
+{'name': 'Sauce Labs Bike Light', 'price': '$9.99'}
+{'name': 'Sauce Labs Onesie', 'price': '$7.99'}
+{'name': 'Sauce Labs Fleece Jacket', 'price': '$49.99'}
+{'name': 'Sauce Labs Backpack', 'price': '$29.99'}
+
+Screenshot Captured Successfully
+
+Confirmation Message
+Thank you for your order!

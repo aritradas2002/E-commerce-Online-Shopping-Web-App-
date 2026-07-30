@@ -1,0 +1,5 @@
+
+Actual Prices : [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+Expected Prices: [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+
+PASS : Products sorted by Price (Low to High)

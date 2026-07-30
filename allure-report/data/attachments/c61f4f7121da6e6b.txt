@@ -1,0 +1,16 @@
+
+Selected Products Added To Cart
+
+Product : Sauce Labs Bike Light
+Price   : $9.99
+---------------------------
+Product : Sauce Labs Onesie
+Price   : $7.99
+---------------------------
+Product : Sauce Labs Backpack
+Price   : $29.99
+---------------------------
+Product : Sauce Labs Fleece Jacket
+Price   : $49.99
+---------------------------
+Cart Badge Count : 4
